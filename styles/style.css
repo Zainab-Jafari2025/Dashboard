@@ -221,5 +221,8 @@ h1 {
   .dashboard {
     grid-template-columns: 1fr;
   }
+  h1{
+    font-size: 20px;
+  }
 }
 
