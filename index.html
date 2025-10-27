@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>داشبورد فروشگاهی</title>
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <h1>به دنیای خرید هوشمند خوش آمدید!🛒</h1>
+    <div class="dashboard">
+      <div class="sidebar">
+        <h2>کنترل پنل</h2>
+        <button id="addProductBtn">افزودن محصول</button>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="جستجو بر اساس نام..."
+        />
+      </div>
+      <div class="main">
+        <div class="product-list" id="productList"></div>
+        <div class="chart-container">
+          <canvas id="inventoryChart"></canvas>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="productModal">
+      <div class="modal-content">
+        <h2>محصول جدید</h2>
+        <input type="text" id="productName" placeholder="نام محصول" />
+        <input type="number" id="productPrice" placeholder="قیمت" />
+        <input type="number" id="productStock" placeholder="موجودی" />
+        <input type="text" id="productImage" placeholder="لینک تصویر" />
+        <button id="saveProductBtn">ذخیره</button>
+        <button id="closeModalBtn">بستن</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
